@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+Pillow
+ExifRead
+opencv-python-headless
+numpy
+python-magic
+torch
+torchvision
+onnxruntime
+python-magic-bin
+geopy
+reportlab

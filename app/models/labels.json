@@ -1,0 +1,184 @@
+{
+  "continents": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "North America",
+    "Oceania",
+    "South America"
+  ],
+  "countries": [
+    "Argentina",
+    "Australia",
+    "Belgium",
+    "Canada",
+    "Colombia",
+    "Czech Republic",
+    "France",
+    "Italy",
+    "Japan",
+    "Mexico",
+    "Norway",
+    "Portugal",
+    "Spain",
+    "Thailand",
+    "UK",
+    "USA"
+  ],
+  "continent_to_idx": {
+    "Africa": 0,
+    "Asia": 1,
+    "Europe": 2,
+    "North America": 3,
+    "Oceania": 4,
+    "South America": 5
+  },
+  "country_to_idx": {
+    "Argentina": 0,
+    "Australia": 1,
+    "Belgium": 2,
+    "Canada": 3,
+    "Colombia": 4,
+    "Czech Republic": 5,
+    "France": 6,
+    "Italy": 7,
+    "Japan": 8,
+    "Mexico": 9,
+    "Norway": 10,
+    "Portugal": 11,
+    "Spain": 12,
+    "Thailand": 13,
+    "UK": 14,
+    "USA": 15
+  },
+  "country_to_continent": {
+    "Argentina": "South America",
+    "Australia": "Oceania",
+    "Belgium": "Europe",
+    "Canada": "North America",
+    "Colombia": "South America",
+    "Czech Republic": "Europe",
+    "France": "Europe",
+    "Italy": "Europe",
+    "Japan": "Asia",
+    "Mexico": "North America",
+    "Norway": "Europe",
+    "Portugal": "Europe",
+    "Spain": "Europe",
+    "Thailand": "Asia",
+    "UK": "Europe",
+    "USA": "North America"
+  },
+  "country_to_coords": {
+    "Argentina": {
+      "lat": -34.6037,
+      "lng": -58.3816
+    },
+    "Australia": {
+      "lat": -35.2809,
+      "lng": 149.13
+    },
+    "Belgium": {
+      "lat": 50.8503,
+      "lng": 4.3517
+    },
+    "Canada": {
+      "lat": 45.4215,
+      "lng": -75.6972
+    },
+    "Colombia": {
+      "lat": 4.711,
+      "lng": -74.0721
+    },
+    "Czech Republic": {
+      "lat": 50.0755,
+      "lng": 14.4378
+    },
+    "France": {
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "Italy": {
+      "lat": 41.9028,
+      "lng": 12.4964
+    },
+    "Japan": {
+      "lat": 35.6762,
+      "lng": 139.6503
+    },
+    "Mexico": {
+      "lat": 19.4326,
+      "lng": -99.1332
+    },
+    "Norway": {
+      "lat": 59.9139,
+      "lng": 10.7522
+    },
+    "Portugal": {
+      "lat": 38.7223,
+      "lng": -9.1393
+    },
+    "Spain": {
+      "lat": 40.4168,
+      "lng": -3.7038
+    },
+    "Thailand": {
+      "lat": 13.7563,
+      "lng": 100.5018
+    },
+    "UK": {
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "USA": {
+      "lat": 38.9072,
+      "lng": -77.0369
+    }
+  },
+  "city_to_country": {
+    "London": "UK",
+    "Paris": "France",
+    "Tokyo": "Japan",
+    "New York": "USA",
+    "New_York": "USA",
+    "Sydney": "Australia",
+    "Toronto": "Canada",
+    "Rome": "Italy",
+    "Madrid": "Spain",
+    "Los Angeles": "USA",
+    "Los_Angeles": "USA",
+    "LosAngeles": "USA",
+    "Chicago": "USA",
+    "Barcelona": "Spain",
+    "Milan": "Italy",
+    "Bangkok": "Thailand",
+    "Buenos Aires": "Argentina",
+    "Buenos_Aires": "Argentina",
+    "BuenosAires": "Argentina",
+    "Mexico City": "Mexico",
+    "Mexico_City": "Mexico",
+    "MexicoCity": "Mexico",
+    "Melbourne": "Australia",
+    "Boston": "USA",
+    "Montreal": "Canada",
+    "Lisbon": "Portugal",
+    "San Francisco": "USA",
+    "San_Francisco": "USA",
+    "Seattle": "USA",
+    "Denver": "USA",
+    "Houston": "USA",
+    "Osaka": "Japan",
+    "Kyoto": "Japan",
+    "Oslo": "Norway",
+    "OSL": "Norway",
+    "PRG": "Czech Republic",
+    "PRS": "France",
+    "TRT": "Canada",
+    "WashingtonDC": "USA",
+    "Minneapolis": "USA",
+    "Miami": "USA",
+    "Phoenix": "USA",
+    "Medellin": "Colombia",
+    "Brussels": "Belgium"
+  }
+}

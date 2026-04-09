@@ -1,0 +1,9 @@
+{
+  "exported_at": "2026-04-09 09:31:35",
+  "checkpoint_epoch": "unknown",
+  "best_acc": 0.0,
+  "model_size_mb": 0.79,
+  "avg_inference_ms": 9.49,
+  "max_inference_ms": 11.37,
+  "onnx_opset": 11
+}
