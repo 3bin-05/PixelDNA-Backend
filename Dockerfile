@@ -9,21 +9,23 @@ RUN apt-get update && apt-get install -y \
     libglib2.0-0 \
     && rm -rf /var/lib/apt/lists/*
 
-# Copy requirements and install
+# Copy requirements
 COPY requirements.txt .
+
+# Install Python dependencies
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copy application code
+# Copy app code
 COPY . .
 
-# Create ml directory for ONNX models
+# Create ml directory
 RUN mkdir -p ml
 
-# Expose port
-EXPOSE 8000
+# Hugging Face Spaces runs on port 7860
+EXPOSE 7860
 
-# Start FastAPI
-CMD ["uvicorn", "app.main:app", \
-     "--host", "0.0.0.0", \
-     "--port", "8000", \
-     "--workers", "2"]
+# Start FastAPI on port 7860
+CMD ["uvicorn", "app.main:app",
+     "--host", "0.0.0.0",
+     "--port", "7860",
+     "--workers", "1"]

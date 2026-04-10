@@ -20,9 +20,9 @@ app = FastAPI(
 # Configure CORS
 origins = [
     "http://localhost:5173",
-    "http://localhost:80",
-    "http://your-oracle-ip",
-    "https://pixeldna.vercel.app"
+    "http://localhost:3000",
+    "https://pixeldna.vercel.app",
+    "https://*.vercel.app"
 ]
 
 app.add_middleware(
